@@ -6,4 +6,8 @@ p {
   padding: 30px;
 }
 
+div {
+  box-sizing: border-box;
+}
+
 /*# sourceMappingURL=styles.css.map */
